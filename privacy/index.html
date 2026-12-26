@@ -26,7 +26,7 @@
   <main id="main" class="container">
     <article class="prose">
       <h1>Privacy policy</h1>
-      <p><em>Last updated: 2026-12-25</em></p>
+      <p><em>Last updated: 2026-12-26</em></p>
 
       <h2>The short version</h2>
       <p><strong>PraiseLoop turns a business's customer reviews into draft social posts.</strong> You approve every post before it goes anywhere, and you decide whether and where to publish it. This policy explains what we collect, why we need it, who we share it with, and how to have it deleted. We do not sell personal information, and we do not use it for advertising. PraiseLoop is a pilot, and some of the integrations described below are not live yet.</p>
@@ -107,7 +107,7 @@
       <h3>Technical data</h3>
       <ul>
         <li>To limit abuse, we count some requests per IP address. For email code requests and similar sign-in limits, the counters are kept in memory and are lost when the server restarts.</li>
-        <li>For failed password sign-ins and password reset requests, we store the IP address in our database with a count and the times involved. These records are not linked to your account, so deleting your account does not remove them, and they are not deleted automatically today.</li>
+        <li>For failed password sign-ins and password reset requests, we store the IP address in our database with a count and the times involved. These records are not linked to your account, so deleting your account does not remove them. We delete each record automatically about 7 days after the last attempt.</li>
         <li>In production, our server logs are designed to exclude review text, captions, email addresses, access tokens and provider responses. They record event names, counts and sanitized error codes. Account deletion logs a file count, not file names.</li>
         <li>Server logs rotate automatically. Each service keeps at most about 30 MB of recent log lines, and older lines are deleted, so the logs hold only recent activity.</li>
         <li>This website is hosted by GitHub Pages. The app is reached through a Cloudflare Tunnel. Those providers carry the request and may keep standard technical logs under their own policies.</li>
